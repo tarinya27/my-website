@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Portfolio | Creative Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Dev<span>Port</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home/Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h3 class="hero-subtitle">Hello, I'm</h3>
+                    <h1 class="hero-title">Alex <span class="highlight">Morgan</span></h1>
+                    <h2 class="hero-role">Full Stack Developer & UI/UX Designer</h2>
+                    <p class="hero-description">
+                        I create immersive digital experiences that blend cutting-edge technology with compelling design. 
+                        Passionate about building responsive web applications that solve real-world problems.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <div class="shape-1"></div>
+                        <div class="shape-2"></div>
+                        <div class="profile-img">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about">
+                    <span>Scroll Down</span>
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+       <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                            <div class="section-header">
+                <!-- Profile Picture Container -->
+                <div class="profile-pic-container">
+                    <div class="profile-pic-wrapper">
+                        <img src="profile_pic.png" alt="Alex Morgan - Full Stack Developer" class="profile-pic">
+                        <div class="profile-pic-frame"></div>
+                        <div class="profile-status">
+                            <div class="status-dot"></div>
+                            <span>Available for work</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <p class="section-subtitle">Get to know the person behind the code</p>
+                <div class="underline"></div>
+            </div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="frame-border"></div>
+                        <div class="about-img">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="tech-icons">
+                            <div class="tech-icon">
+                                <i class="fab fa-js-square"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="tech-icon">
+                                <i class="fab fa-react"></i>
+                                <span>React</span>
+                            </div>
+                            <div class="tech-icon">
+                                <i class="fab fa-node-js"></i>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="tech-icon">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <h3>Hello! I'm Alex Morgan</h3>
+                    <p class="about-description">
+                        I'm a passionate <span class="highlight-text">Full Stack Developer</span> with over 5 years of experience crafting digital solutions that blend technical excellence with user-centric design. My journey in tech started with a Computer Science degree from Stanford University, and since then I've worked with startups and Fortune 500 companies alike.
+                    </p>
+                    
+                    <p class="about-description">
+                        My philosophy is simple: <span class="highlight-text">build products that people love to use</span>. I believe that great code is not just about functionality, but about creating intuitive, accessible, and delightful experiences for every user.
+                    </p>
+
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Education</h4>
+                                <p>M.S. Computer Science, Stanford University</p>
+                                <p>B.S. Software Engineering, MIT</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Experience</h4>
+                                <p>Senior Developer at TechVision Inc. (2020-Present)</p>
+                                <p>Full Stack Developer at NovaStartups (2018-2020)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Location</h4>
+                                <p>San Francisco, California</p>
+                                <p>Open to remote opportunities worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-container">
+                        <h3>My Technical Expertise</h3>
+                        <div class="skills-grid">
+                            <div class="skill">
+                                <div class="skill-header">
+                                    <span>Frontend Development</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill">
+                                <div class="skill-header">
+                                    <span>Backend Development</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill">
+                                <div class="skill-header">
+                                    <span>UI/UX Design</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill">
+                                <div class="skill-header">
+                                    <span>DevOps & Cloud</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary about-btn">
+                        <i class="fas fa-paper-plane"></i> Let's Work Together
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+                <p class="section-subtitle">A showcase of my recent work and innovations</p>
+                <div class="underline"></div>
+            </div>
+
+            <!-- Project Filter -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="design">UI/UX</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="web fullstack">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" title="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <button class="project-link view-details" title="View Details">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-badge">Featured</div>
+                        <div class="image-placeholder project-img">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe API</span>
+                        </div>
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">
+                            A full-featured e-commerce solution with real-time inventory, payment processing, and admin dashboard.
+                        </p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="far fa-calendar"></i>
+                                <span>Completed: Dec 2023</span>
+                            </div>
+                            <div class="stat">
+                                <i class="far fa-clock"></i>
+                                <span>4 Months</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" title="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <button class="project-link view-details" title="View Details">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder project-img">
+                            <i class="fas fa-running"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Redux</span>
+                            <span class="tech-tag">Google Maps API</span>
+                        </div>
+                        <h3 class="project-title">Fitness Tracker App</h3>
+                        <p class="project-description">
+                            Mobile fitness application with workout planning, progress tracking, and social features.
+                        </p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="far fa-calendar"></i>
+                                <span>Completed: Oct 2023</span>
+                            </div>
+                            <div class="stat">
+                                <i class="far fa-clock"></i>
+                                <span>3 Months</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="design web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" title="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <button class="project-link view-details" title="View Details">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder project-img">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tech">
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Adobe XD</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <h3 class="project-title">Design System Library</h3>
+                        <p class="project-description">
+                            Comprehensive design system with reusable components, typography scale, and accessibility guidelines.
+                        </p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="far fa-calendar"></i>
+                                <span>Completed: Aug 2023</span>
+                            </div>
+                            <div class="stat">
+                                <i class="far fa-clock"></i>
+                                <span>2 Months</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="fullstack web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" title="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <button class="project-link view-details" title="View Details">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder project-img">
+                            <i class="fas fa-video"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">WebRTC</span>
+                        </div>
+                        <h3 class="project-title">Video Conferencing Tool</h3>
+                        <p class="project-description">
+                            Real-time video conferencing platform with screen sharing, chat, and recording capabilities.
+                        </p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="far fa-calendar"></i>
+                                <span>Completed: Jun 2023</span>
+                            </div>
+                            <div class="stat">
+                                <i class="far fa-clock"></i>
+                                <span>5 Months</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" title="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <button class="project-link view-details" title="View Details">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder project-img">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tech">
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <h3 class="project-title">Data Analytics Dashboard</h3>
+                        <p class="project-description">
+                            Interactive dashboard for visualizing complex datasets with real-time updates and custom reports.
+                        </p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="far fa-calendar"></i>
+                                <span>Completed: Apr 2023</span>
+                            </div>
+                            <div class="stat">
+                                <i class="far fa-clock"></i>
+                                <span>3 Months</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="mobile design">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="project-link" title="View Code">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <button class="project-link view-details" title="View Details">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-placeholder project-img">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Bloc Pattern</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                        <h3 class="project-title">Language Learning App</h3>
+                        <p class="project-description">
+                            Gamified language learning platform with speech recognition and personalized learning paths.
+                        </p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <i class="far fa-calendar"></i>
+                                <span>Completed: Feb 2023</span>
+                            </div>
+                            <div class="stat">
+                                <i class="far fa-clock"></i>
+                                <span>4 Months</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="view-more-container">
+                <button class="btn btn-secondary" id="load-more">
+                    <i class="fas fa-plus"></i> Load More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal (Hidden by default) -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <!-- Content will be injected by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+        <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <p class="section-subtitle">Let's discuss your next project or just say hello</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Info Cards -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Email Address</h3>
+                            <p>alex.morgan@devport.com</p>
+                            <a href="mailto:alex.morgan@devport.com" class="info-link">Send Email <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Phone Number</h3>
+                            <p>+1 (555) 123-4567</p>
+                            <a href="tel:+15551234567" class="info-link">Call Now <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Location</h3>
+                            <p>San Francisco, CA</p>
+                            <a href="https://maps.google.com" target="_blank" class="info-link">View Map <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Working Hours</h3>
+                            <p>Mon - Fri: 9AM - 6PM PST</p>
+                            <p>Weekends: Available for urgent projects</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <div class="form-header">
+                        <h3>Send a Message</h3>
+                        <p>Fill out the form below and I'll get back to you within 24 hours</p>
+                    </div>
+
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <div class="input-group">
+                                <input type="text" id="name" name="name" required>
+                                <label for="name">Your Name</label>
+                                <div class="underline"></div>
+                            </div>
+                            <div class="input-group">
+                                <input type="email" id="email" name="email" required>
+                                <label for="email">Email Address</label>
+                                <div class="underline"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="input-group">
+                                <input type="text" id="subject" name="subject" required>
+                                <label for="subject">Subject</label>
+                                <div class="underline"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="input-group textarea-group">
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <label for="message">Your Message</label>
+                                <div class="underline"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-footer">
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                            <div class="form-notice">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Your information is secure and will never be shared</span>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Success Message (Initially Hidden) -->
+                    <div class="success-message" id="successMessage">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+                        <button class="btn btn-secondary" id="sendAnother">Send Another Message</button>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="social-connect">
+                    <h3>Connect With Me</h3>
+                    <p>Follow me on social media for updates and insights</p>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                            <span>Twitter</span>
+                        </a>
+                        <a href="https://dribbble.com" target="_blank" class="social-link">
+                            <i class="fab fa-dribbble"></i>
+                            <span>Dribbble</span>
+                        </a>
+                        <a href="https://codepen.io" target="_blank" class="social-link">
+                            <i class="fab fa-codepen"></i>
+                            <span>CodePen</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Contact -->
+            <div class="quick-contact">
+                <div class="quick-contact-item">
+                    <i class="fas fa-rocket"></i>
+                    <div>
+                        <h4>Quick Response</h4>
+                        <p>Typically replies within 2 hours</p>
+                    </div>
+                </div>
+                <div class="quick-contact-item">
+                    <i class="fas fa-handshake"></i>
+                    <div>
+                        <h4>Available for Freelance</h4>
+                        <p>Taking on new projects starting next month</p>
+                    </div>
+                </div>
+                <div class="quick-contact-item">
+                    <i class="fas fa-globe"></i>
+                    <div>
+                        <h4>Remote Work</h4>
+                        <p>Available for projects worldwide</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">Dev<span>Port</span></a>
+                    <p>Creating digital experiences that inspire and engage users through innovative design and cutting-edge technology.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Mobile Apps</a></li>
+                        <li><a href="#">UI/UX Design</a></li>
+                        <li><a href="#">Consulting</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to my newsletter for the latest updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 DevPort. All rights reserved. | Designed & Developed with <i class="fas fa-heart"></i> by Alex Morgan</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
